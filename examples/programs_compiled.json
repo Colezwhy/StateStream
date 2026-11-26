@@ -1,0 +1,1286 @@
+[
+ {
+  "id": "t_kitchen_kettle",
+  "k": -1,
+  "ops": [
+   [
+    "create",
+    "kitchen_counter",
+    "counter"
+   ],
+   [
+    "create",
+    "stove",
+    "gas stove"
+   ],
+   [
+    "create",
+    "kettle",
+    "silver kettle"
+   ],
+   [
+    "create",
+    "bowl",
+    "wooden bowl"
+   ],
+   [
+    "create",
+    "oranges",
+    "oranges"
+   ],
+   [
+    "create",
+    "window",
+    "window"
+   ],
+   [
+    "create",
+    "blinds",
+    "white blinds"
+   ],
+   [
+    "world",
+    "light",
+    "bright"
+   ],
+   [
+    "world",
+    "time_of_day",
+    "day"
+   ]
+  ]
+ },
+ {
+  "id": "t_kitchen_kettle",
+  "k": 0,
+  "t": 3,
+  "cmd": "The kettle starts to boil and white steam pours from its spout.",
+  "cmd_resolved": "The kettle starts to boil and white steam pours from its spout.",
+  "cls": "change",
+  "target": "kettle",
+  "subject": "kettle",
+  "ops": [
+   [
+    "act",
+    "kettle",
+    "starts to boil"
+   ],
+   [
+    "set",
+    "kettle",
+    "steam = white steam pouring from the spout"
+   ],
+   [
+    "verify",
+    "Is white steam pouring from the kettle's spout?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is white steam pouring from the kettle's spout?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_kitchen_kettle",
+  "k": 1,
+  "t": 10,
+  "cmd": "A grey tabby cat jumps up onto the counter and sits beside the bowl of oranges.",
+  "cmd_resolved": "A grey tabby cat jumps up onto the counter and sits beside the bowl of oranges.",
+  "cls": "create",
+  "target": "cat",
+  "subject": "grey tabby cat",
+  "ops": [
+   [
+    "create",
+    "cat",
+    "grey tabby cat"
+   ],
+   [
+    "set",
+    "cat",
+    "at = beside the bowl"
+   ],
+   [
+    "verify",
+    "Is there a grey tabby cat on the counter?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is there a grey tabby cat on the counter?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_kitchen_kettle",
+  "k": 2,
+  "t": 17,
+  "cmd": "The white blinds come down and cover the window.",
+  "cmd_resolved": "The white blinds come down and cover the window.",
+  "cls": "change",
+  "target": "blinds",
+  "subject": "white blinds",
+  "ops": [
+   [
+    "act",
+    "blinds",
+    "come down and cover the window"
+   ],
+   [
+    "set",
+    "blinds",
+    "position = closed"
+   ],
+   [
+    "verify",
+    "Are the white blinds covering the window?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Are the white blinds covering the window?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_kitchen_kettle",
+  "k": 3,
+  "t": 24,
+  "cmd": "The grey cat jumps down from the counter and leaves the kitchen.",
+  "cmd_resolved": "The grey cat jumps down from the counter and leaves the kitchen.",
+  "cls": "override",
+  "target": "cat",
+  "subject": "cat",
+  "ops": [
+   [
+    "act",
+    "cat",
+    "jumps down and leaves the kitchen"
+   ],
+   [
+    "del",
+    "cat",
+    ""
+   ],
+   [
+    "verify",
+    "Is there a grey tabby cat on the counter?",
+    "no"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is there a grey tabby cat on the counter?",
+    "a": "no"
+   }
+  ]
+ },
+ {
+  "id": "t_library_book",
+  "k": -1,
+  "ops": [
+   [
+    "create",
+    "library",
+    "quiet library"
+   ],
+   [
+    "create",
+    "bookshelf",
+    "tall wooden bookshelves"
+   ],
+   [
+    "create",
+    "reading_table",
+    "reading table"
+   ],
+   [
+    "create",
+    "open_red_book",
+    "open red book"
+   ],
+   [
+    "create",
+    "green_desk_lamp",
+    "glowing green desk lamp"
+   ],
+   [
+    "world",
+    "time_of_day",
+    "evening"
+   ],
+   [
+    "world",
+    "light",
+    "soft indoor light"
+   ],
+   [
+    "world",
+    "weather",
+    "clear"
+   ]
+  ]
+ },
+ {
+  "id": "t_library_book",
+  "k": 0,
+  "t": 3,
+  "cmd": "The green desk lamp switches off.",
+  "cmd_resolved": "The green desk lamp switches off.",
+  "cls": "change",
+  "target": "green_desk_lamp",
+  "subject": "green desk lamp",
+  "ops": [
+   [
+    "act",
+    "green_desk_lamp",
+    "switches off"
+   ],
+   [
+    "set",
+    "green_desk_lamp",
+    "light = off"
+   ],
+   [
+    "verify",
+    "Is the green desk lamp glowing?",
+    "no"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is the green desk lamp glowing?",
+    "a": "no"
+   }
+  ]
+ },
+ {
+  "id": "t_library_book",
+  "k": 1,
+  "t": 10,
+  "cmd": "The red book snaps shut.",
+  "cmd_resolved": "The red book snaps shut.",
+  "cls": "change",
+  "target": "open_red_book",
+  "subject": "red book",
+  "ops": [
+   [
+    "act",
+    "open_red_book",
+    "snaps shut"
+   ],
+   [
+    "set",
+    "open_red_book",
+    "state = closed"
+   ],
+   [
+    "verify",
+    "Is the red book open?",
+    "no"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is the red book open?",
+    "a": "no"
+   }
+  ]
+ },
+ {
+  "id": "t_library_book",
+  "k": 2,
+  "t": 17,
+  "cmd": "A black cat jumps onto the reading table and curls up next to the book.",
+  "cmd_resolved": "A black cat jumps onto the reading table and curls up next to the book.",
+  "cls": "create",
+  "target": "black_cat",
+  "subject": "black cat",
+  "ops": [
+   [
+    "create",
+    "black_cat",
+    "black cat"
+   ],
+   [
+    "act",
+    "black_cat",
+    "jumps onto the table and curls up"
+   ],
+   [
+    "verify",
+    "Is there a black cat on the reading table?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is there a black cat on the reading table?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_library_book",
+  "k": 3,
+  "t": 24,
+  "cmd": "The black cat stretches its front legs and yawns, then curls up again.",
+  "cmd_resolved": "The black cat stretches its front legs and yawns, then curls up again.",
+  "cls": "transient",
+  "target": null,
+  "subject": null,
+  "ops": [
+   [
+    "act",
+    "black_cat",
+    "stretches front legs and yawns"
+   ],
+   [
+    "act",
+    "black_cat",
+    "curls up again"
+   ]
+  ],
+  "world": [],
+  "checks": []
+ },
+ {
+  "id": "t_aquarium_fish",
+  "k": -1,
+  "ops": [
+   [
+    "create",
+    "aquarium",
+    "home aquarium"
+   ],
+   [
+    "create",
+    "water",
+    "clear water"
+   ],
+   [
+    "create",
+    "plants",
+    "green plants"
+   ],
+   [
+    "create",
+    "treasure_chest",
+    "closed treasure chest"
+   ],
+   [
+    "create",
+    "goldfish",
+    "orange goldfish"
+   ],
+   [
+    "world",
+    "light",
+    "white light"
+   ],
+   [
+    "world",
+    "time_of_day",
+    "day"
+   ]
+  ]
+ },
+ {
+  "id": "t_aquarium_fish",
+  "k": 0,
+  "t": 3,
+  "cmd": "The lid of the treasure chest opens and bubbles stream out.",
+  "cmd_resolved": "The lid of the treasure chest opens and bubbles stream out.",
+  "cls": "create",
+  "target": "bubbles",
+  "subject": "bubbles",
+  "ops": [
+   [
+    "name",
+    "treasure_chest_lid",
+    "lid"
+   ],
+   [
+    "act",
+    "treasure_chest_lid",
+    "opens"
+   ],
+   [
+    "set",
+    "treasure_chest_lid",
+    "state = open"
+   ],
+   [
+    "create",
+    "bubbles",
+    "bubbles"
+   ],
+   [
+    "verify",
+    "Is the treasure chest lid open?",
+    "yes"
+   ],
+   [
+    "verify",
+    "Are bubbles visible in the water?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is the treasure chest lid open?",
+    "a": "yes"
+   },
+   {
+    "q": "Are bubbles visible in the water?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_aquarium_fish",
+  "k": 1,
+  "t": 10,
+  "cmd": "A bright blue fish swims in and stays near the plants.",
+  "cmd_resolved": "A bright blue fish swims in and stays near the plants.",
+  "cls": "create",
+  "target": "blue_fish",
+  "subject": "bright blue fish",
+  "ops": [
+   [
+    "create",
+    "blue_fish",
+    "bright blue fish"
+   ],
+   [
+    "act",
+    "blue_fish",
+    "swims in and stays near the plants"
+   ],
+   [
+    "verify",
+    "Is there a bright blue fish in the water?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is there a bright blue fish in the water?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_aquarium_fish",
+  "k": 2,
+  "t": 17,
+  "cmd": "The aquarium light changes to a deep blue night light.",
+  "cmd_resolved": "The aquarium light changes to a deep blue night light.",
+  "cls": "global",
+  "target": "light",
+  "subject": null,
+  "ops": [
+   [
+    "name",
+    "aquarium_light",
+    "aquarium light"
+   ],
+   [
+    "act",
+    "aquarium_light",
+    "changes to deep blue night light"
+   ],
+   [
+    "world",
+    "light",
+    "deep blue night light"
+   ],
+   [
+    "verify",
+    "Is the aquarium light deep blue?",
+    "yes"
+   ]
+  ],
+  "world": [
+   [
+    "world",
+    "light",
+    "deep blue night light"
+   ]
+  ],
+  "checks": [
+   {
+    "q": "Is the aquarium light deep blue?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_aquarium_fish",
+  "k": 3,
+  "t": 24,
+  "cmd": "The orange goldfish swims a quick circle and returns to where it was.",
+  "cmd_resolved": "The orange goldfish swims a quick circle and returns to where it was.",
+  "cls": "transient",
+  "target": null,
+  "subject": null,
+  "ops": [
+   [
+    "act",
+    "goldfish",
+    "swims a quick circle"
+   ],
+   [
+    "verify",
+    "Is the orange goldfish in the water?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is the orange goldfish in the water?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_attic_trunk",
+  "k": -1,
+  "ops": [
+   [
+    "create",
+    "attic",
+    "wooden floorboards"
+   ],
+   [
+    "create",
+    "trunk",
+    "closed wooden trunk"
+   ],
+   [
+    "create",
+    "window",
+    "small round window"
+   ],
+   [
+    "create",
+    "boxes",
+    "old boxes"
+   ],
+   [
+    "world",
+    "time_of_day",
+    "daytime"
+   ],
+   [
+    "world",
+    "light",
+    "dim"
+   ]
+  ]
+ },
+ {
+  "id": "t_attic_trunk",
+  "k": 0,
+  "t": 3,
+  "cmd": "The lid of the wooden trunk creaks open.",
+  "cmd_resolved": "The lid of the wooden trunk creaks open.",
+  "cls": "change",
+  "target": "trunk",
+  "subject": "wooden trunk",
+  "ops": [
+   [
+    "name",
+    "trunk_lid",
+    "wooden lid"
+   ],
+   [
+    "act",
+    "trunk_lid",
+    "creaks open"
+   ],
+   [
+    "set",
+    "trunk",
+    "lid_state = open"
+   ],
+   [
+    "verify",
+    "Is the trunk lid open?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is the trunk lid open?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_attic_trunk",
+  "k": 1,
+  "t": 10,
+  "cmd": "Night falls and moonlight shines through the round window.",
+  "cmd_resolved": "Night falls and moonlight shines through the round window.",
+  "cls": "global",
+  "target": "time_of_day",
+  "subject": null,
+  "ops": [
+   [
+    "world",
+    "time_of_day",
+    "night"
+   ],
+   [
+    "world",
+    "light",
+    "moonlight"
+   ],
+   [
+    "verify",
+    "Is it nighttime?",
+    "yes"
+   ],
+   [
+    "verify",
+    "Is moonlight shining through the round window?",
+    "yes"
+   ]
+  ],
+  "world": [
+   [
+    "world",
+    "time_of_day",
+    "night"
+   ],
+   [
+    "world",
+    "light",
+    "moonlight"
+   ]
+  ],
+  "checks": [
+   {
+    "q": "Is it nighttime?",
+    "a": "yes"
+   },
+   {
+    "q": "Is moonlight shining through the round window?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_attic_trunk",
+  "k": 2,
+  "t": 17,
+  "cmd": "A barn owl flies in and perches on the edge of the trunk.",
+  "cmd_resolved": "A barn owl flies in and perches on the edge of the trunk.",
+  "cls": "create",
+  "target": "owl",
+  "subject": "barn owl",
+  "ops": [
+   [
+    "create",
+    "owl",
+    "barn owl"
+   ],
+   [
+    "act",
+    "owl",
+    "flies in and perches"
+   ],
+   [
+    "verify",
+    "Is there a barn owl perched on the edge of the trunk?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is there a barn owl perched on the edge of the trunk?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_attic_trunk",
+  "k": 3,
+  "t": 24,
+  "cmd": "The owl turns its head around, then looks forward again.",
+  "cmd_resolved": "The owl turns its head around, then looks forward again.",
+  "cls": "transient",
+  "target": null,
+  "subject": null,
+  "ops": [
+   [
+    "act",
+    "owl",
+    "turns head around, then looks forward"
+   ]
+  ],
+  "world": [],
+  "checks": []
+ },
+ {
+  "id": "t_arctic_igloo",
+  "k": -1,
+  "ops": [
+   [
+    "create",
+    "igloo",
+    "snow igloo"
+   ],
+   [
+    "create",
+    "snowfield",
+    "wide flat snowfield"
+   ],
+   [
+    "world",
+    "sky",
+    "clear daytime"
+   ]
+  ]
+ },
+ {
+  "id": "t_arctic_igloo",
+  "k": 0,
+  "t": 3,
+  "cmd": "A polar bear walks in and stops beside the igloo.",
+  "cmd_resolved": "A polar bear walks in and stops beside the igloo.",
+  "cls": "create",
+  "target": "polar_bear",
+  "subject": "polar bear",
+  "ops": [
+   [
+    "create",
+    "polar_bear",
+    "polar bear"
+   ],
+   [
+    "act",
+    "polar_bear",
+    "walks in and stops"
+   ],
+   [
+    "verify",
+    "Is there a polar bear beside the igloo?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is there a polar bear beside the igloo?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_arctic_igloo",
+  "k": 1,
+  "t": 10,
+  "cmd": "Night falls and green northern lights appear in the sky.",
+  "cmd_resolved": "Night falls and green northern lights appear in the sky.",
+  "cls": "global",
+  "target": "time_of_day",
+  "subject": null,
+  "ops": [
+   [
+    "world",
+    "time_of_day",
+    "night"
+   ],
+   [
+    "world",
+    "sky",
+    "northern lights"
+   ],
+   [
+    "verify",
+    "Is the sky clear daytime?",
+    "no"
+   ],
+   [
+    "verify",
+    "Are green northern lights in the sky?",
+    "yes"
+   ]
+  ],
+  "world": [
+   [
+    "world",
+    "time_of_day",
+    "night"
+   ],
+   [
+    "world",
+    "sky",
+    "northern lights"
+   ]
+  ],
+  "checks": [
+   {
+    "q": "Is the sky clear daytime?",
+    "a": "no"
+   },
+   {
+    "q": "Are green northern lights in the sky?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_arctic_igloo",
+  "k": 2,
+  "t": 17,
+  "cmd": "A red flag on a pole is planted in the snow next to the igloo.",
+  "cmd_resolved": "A red flag on a pole is planted in the snow next to the igloo.",
+  "cls": "create",
+  "target": "flag_pole",
+  "subject": "red flag",
+  "ops": [
+   [
+    "create",
+    "flag_pole",
+    "red flag on a pole"
+   ],
+   [
+    "act",
+    "flag_pole",
+    "planted in the snow"
+   ],
+   [
+    "verify",
+    "Is there a red flag on a pole next to the igloo?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is there a red flag on a pole next to the igloo?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_arctic_igloo",
+  "k": 3,
+  "t": 24,
+  "cmd": "The polar bear walks away out of view.",
+  "cmd_resolved": "The polar bear walks away out of view.",
+  "cls": "override",
+  "target": "polar_bear",
+  "subject": "polar bear",
+  "ops": [
+   [
+    "act",
+    "polar_bear",
+    "walks away out of view"
+   ],
+   [
+    "del",
+    "polar_bear",
+    ""
+   ],
+   [
+    "verify",
+    "Is there a polar bear beside the igloo?",
+    "no"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is there a polar bear beside the igloo?",
+    "a": "no"
+   }
+  ]
+ },
+ {
+  "id": "t_garden_shed",
+  "k": -1,
+  "ops": [
+   [
+    "create",
+    "shed",
+    "wooden shed"
+   ],
+   [
+    "name",
+    "shed_door",
+    "closed wooden door"
+   ],
+   [
+    "create",
+    "wheelbarrow",
+    "metal wheelbarrow"
+   ],
+   [
+    "set",
+    "wheelbarrow",
+    "soil = full of dark soil"
+   ],
+   [
+    "create",
+    "tulip_bed",
+    "bed of red tulips"
+   ],
+   [
+    "world",
+    "time_of_day",
+    "daylight"
+   ]
+  ]
+ },
+ {
+  "id": "t_garden_shed",
+  "k": 0,
+  "t": 3,
+  "cmd": "The shed door swings open.",
+  "cmd_resolved": "The shed door swings open.",
+  "cls": "change",
+  "target": "shed_door",
+  "subject": "door",
+  "ops": [
+   [
+    "act",
+    "shed_door",
+    "swings open"
+   ],
+   [
+    "set",
+    "shed_door",
+    "state = open"
+   ],
+   [
+    "verify",
+    "Is the shed door open?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is the shed door open?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_garden_shed",
+  "k": 1,
+  "t": 10,
+  "cmd": "The wheelbarrow tips over and soil spills onto the path.",
+  "cmd_resolved": "The wheelbarrow tips over and soil spills onto the path.",
+  "cls": "change",
+  "target": "wheelbarrow",
+  "subject": "wheelbarrow",
+  "ops": [
+   [
+    "act",
+    "wheelbarrow",
+    "tips over"
+   ],
+   [
+    "set",
+    "wheelbarrow",
+    "soil = spilled on the path"
+   ],
+   [
+    "verify",
+    "Is soil spilled on the path?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is soil spilled on the path?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_garden_shed",
+  "k": 2,
+  "t": 17,
+  "cmd": "A robin lands on the handle of the wheelbarrow.",
+  "cmd_resolved": "A robin lands on the handle of the wheelbarrow.",
+  "cls": "create",
+  "target": "robin",
+  "subject": "robin",
+  "ops": [
+   [
+    "create",
+    "robin",
+    "red robin"
+   ],
+   [
+    "verify",
+    "Is a red robin on the wheelbarrow handle?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is a red robin on the wheelbarrow handle?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_garden_shed",
+  "k": 3,
+  "t": 24,
+  "cmd": "The sun sets and the garden glows orange.",
+  "cmd_resolved": "The sun sets and the garden glows orange.",
+  "cls": "global",
+  "target": "time_of_day",
+  "subject": null,
+  "ops": [
+   [
+    "world",
+    "time_of_day",
+    "sunset"
+   ],
+   [
+    "world",
+    "sky",
+    "glowing orange"
+   ],
+   [
+    "verify",
+    "Is the sky glowing orange?",
+    "yes"
+   ]
+  ],
+  "world": [
+   [
+    "world",
+    "time_of_day",
+    "sunset"
+   ],
+   [
+    "world",
+    "sky",
+    "glowing orange"
+   ]
+  ],
+  "checks": [
+   {
+    "q": "Is the sky glowing orange?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_art_studio",
+  "k": -1,
+  "ops": [
+   [
+    "create",
+    "easel",
+    "wooden easel"
+   ],
+   [
+    "create",
+    "canvas",
+    "blank white canvas"
+   ],
+   [
+    "create",
+    "stool",
+    "wooden stool"
+   ],
+   [
+    "create",
+    "table",
+    "wooden table"
+   ],
+   [
+    "create",
+    "paint_pots",
+    "paint pots"
+   ],
+   [
+    "world",
+    "time_of_day",
+    "daylight"
+   ]
+  ]
+ },
+ {
+  "id": "t_art_studio",
+  "k": 0,
+  "t": 3,
+  "cmd": "The white canvas becomes covered with a colourful painting of flowers.",
+  "cmd_resolved": "The white canvas becomes covered with a colourful painting of flowers.",
+  "cls": "change",
+  "target": "canvas",
+  "subject": "white canvas",
+  "ops": [
+   [
+    "act",
+    "canvas",
+    "becomes covered with colorful flowers"
+   ],
+   [
+    "set",
+    "canvas",
+    "painting = colorful flowers"
+   ],
+   [
+    "verify",
+    "Is the canvas covered with a painting?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is the canvas covered with a painting?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_art_studio",
+  "k": 1,
+  "t": 10,
+  "cmd": "A tabby cat jumps onto the wooden stool and sits.",
+  "cmd_resolved": "A tabby cat jumps onto the wooden stool and sits.",
+  "cls": "create",
+  "target": "cat",
+  "subject": "tabby cat",
+  "ops": [
+   [
+    "create",
+    "cat",
+    "tabby cat"
+   ],
+   [
+    "verify",
+    "Is there a tabby cat on the stool?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is there a tabby cat on the stool?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_art_studio",
+  "k": 2,
+  "t": 17,
+  "cmd": "Evening falls and the room is lit by a warm lamp.",
+  "cmd_resolved": "Evening falls and the room is lit by a warm lamp.",
+  "cls": "global",
+  "target": "time_of_day",
+  "subject": null,
+  "ops": [
+   [
+    "world",
+    "time_of_day",
+    "evening"
+   ],
+   [
+    "create",
+    "lamp",
+    "warm lamp"
+   ],
+   [
+    "set",
+    "lamp",
+    "light = on"
+   ],
+   [
+    "verify",
+    "Is the room lit by a warm lamp?",
+    "yes"
+   ]
+  ],
+  "world": [
+   [
+    "world",
+    "time_of_day",
+    "evening"
+   ]
+  ],
+  "checks": [
+   {
+    "q": "Is the room lit by a warm lamp?",
+    "a": "yes"
+   }
+  ]
+ },
+ {
+  "id": "t_art_studio",
+  "k": 3,
+  "t": 24,
+  "cmd": "Nothing else changes.",
+  "cmd_resolved": "Nothing else changes.",
+  "cls": "transient",
+  "target": null,
+  "subject": null,
+  "ops": [
+   [
+    "verify",
+    "Is the canvas covered with a painting?",
+    "yes"
+   ],
+   [
+    "verify",
+    "Is there a tabby cat on the stool?",
+    "yes"
+   ],
+   [
+    "verify",
+    "Is the room lit by a warm lamp?",
+    "yes"
+   ]
+  ],
+  "world": [],
+  "checks": [
+   {
+    "q": "Is the canvas covered with a painting?",
+    "a": "yes"
+   },
+   {
+    "q": "Is there a tabby cat on the stool?",
+    "a": "yes"
+   },
+   {
+    "q": "Is the room lit by a warm lamp?",
+    "a": "yes"
+   }
+  ]
+ }
+]

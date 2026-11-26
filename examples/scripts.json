@@ -1,0 +1,156 @@
+[
+ {
+  "id": "t_arctic_igloo",
+  "scene": "An igloo on the snow under a clear daytime sky, with a wide flat snowfield around it.",
+  "events": [
+   {
+    "t": 3,
+    "cmd": "A polar bear walks in and stops beside the igloo."
+   },
+   {
+    "t": 10,
+    "cmd": "Night falls and green northern lights appear in the sky."
+   },
+   {
+    "t": 17,
+    "cmd": "A red flag on a pole is planted in the snow next to the igloo."
+   },
+   {
+    "t": 24,
+    "cmd": "The polar bear walks away out of view."
+   }
+  ]
+ },
+ {
+  "id": "t_kitchen_kettle",
+  "scene": "A bright kitchen: a silver kettle sits on the stove, a wooden bowl of oranges on the counter, and a window with open white blinds above the sink.",
+  "events": [
+   {
+    "t": 3,
+    "cmd": "The kettle starts to boil and white steam pours from its spout."
+   },
+   {
+    "t": 10,
+    "cmd": "A grey tabby cat jumps up onto the counter and sits beside the bowl of oranges."
+   },
+   {
+    "t": 17,
+    "cmd": "The white blinds come down and cover the window."
+   },
+   {
+    "t": 24,
+    "cmd": "The grey cat jumps down from the counter and leaves the kitchen."
+   }
+  ]
+ },
+ {
+  "id": "t_art_studio",
+  "scene": "An art studio in daylight: a large blank white canvas on an easel, a wooden stool, and a table with paint pots.",
+  "events": [
+   {
+    "t": 3,
+    "cmd": "The white canvas becomes covered with a colourful painting of flowers."
+   },
+   {
+    "t": 10,
+    "cmd": "A tabby cat jumps onto the wooden stool and sits."
+   },
+   {
+    "t": 17,
+    "cmd": "Evening falls and the room is lit by a warm lamp."
+   },
+   {
+    "t": 24,
+    "cmd": "Nothing else changes."
+   }
+  ]
+ },
+ {
+  "id": "t_attic_trunk",
+  "scene": "A dim attic in daytime: a closed wooden trunk on the floorboards, a small round window, and old boxes in the corner.",
+  "events": [
+   {
+    "t": 3,
+    "cmd": "The lid of the wooden trunk creaks open."
+   },
+   {
+    "t": 10,
+    "cmd": "Night falls and moonlight shines through the round window."
+   },
+   {
+    "t": 17,
+    "cmd": "A barn owl flies in and perches on the edge of the trunk."
+   },
+   {
+    "t": 24,
+    "cmd": "The owl turns its head around, then looks forward again."
+   }
+  ]
+ },
+ {
+  "id": "t_library_book",
+  "scene": "A quiet library: tall wooden bookshelves and a reading table with an open red book and a glowing green desk lamp.",
+  "events": [
+   {
+    "t": 3,
+    "cmd": "The green desk lamp switches off."
+   },
+   {
+    "t": 10,
+    "cmd": "The red book snaps shut."
+   },
+   {
+    "t": 17,
+    "cmd": "A black cat jumps onto the reading table and curls up next to the book."
+   },
+   {
+    "t": 24,
+    "cmd": "The black cat stretches its front legs and yawns, then curls up again."
+   }
+  ]
+ },
+ {
+  "id": "t_aquarium_fish",
+  "scene": "A home aquarium lit with white light: clear water, green plants, a closed treasure chest on the gravel, and one orange goldfish.",
+  "events": [
+   {
+    "t": 3,
+    "cmd": "The lid of the treasure chest opens and bubbles stream out."
+   },
+   {
+    "t": 10,
+    "cmd": "A bright blue fish swims in and stays near the plants."
+   },
+   {
+    "t": 17,
+    "cmd": "The aquarium light changes to a deep blue night light."
+   },
+   {
+    "t": 24,
+    "cmd": "The orange goldfish swims a quick circle and returns to where it was."
+   }
+  ]
+ },
+ {
+  "id": "t_garden_shed",
+  "scene": "A garden in daylight: a wooden shed with its door closed, a wheelbarrow full of soil standing upright, and a bed of red tulips.",
+  "events": [
+   {
+    "t": 3,
+    "cmd": "The shed door swings open."
+   },
+   {
+    "t": 10,
+    "cmd": "The wheelbarrow tips over and soil spills onto the path."
+   },
+   {
+    "t": 17,
+    "cmd": "A robin lands on the handle of the wheelbarrow."
+   },
+   {
+    "t": 24,
+    "cmd": "The sun sets and the garden glows orange."
+   }
+  ]
+ }
+]

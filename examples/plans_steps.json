@@ -1,0 +1,618 @@
+{
+ "t_kitchen_kettle/0": {
+  "steps": [
+   {
+    "sentence": "The silver kettle on the stove begins to boil, emitting white steam from its spout.",
+    "acts_on": [
+     "kettle"
+    ],
+    "result": "The kettle is actively boiling, with white steam visibly pouring from its spout.",
+    "guard": {
+     "question": "Is the kettle actively boiling with white steam pouring from its spout?",
+     "answer": "yes"
+    },
+    "duration": 2.5
+   }
+  ],
+  "when": null,
+  "moves": [
+   "kettle"
+  ],
+  "after": {
+   "kettle": "The silver kettle remains on the stove, actively boiling with white steam pouring from its spout."
+  }
+ },
+ "t_kitchen_kettle/1": {
+  "steps": [
+   {
+    "sentence": "A grey tabby cat leaps onto the counter from below and lands beside the wooden bowl of oranges.",
+    "acts_on": [
+     "cat"
+    ],
+    "result": "A grey tabby cat is now sitting beside the wooden bowl of oranges on the counter.",
+    "guard": {
+     "question": "Is the cat sitting beside the bowl of oranges?",
+     "answer": "yes"
+    },
+    "duration": 1.5
+   }
+  ],
+  "when": null,
+  "moves": [
+   "cat"
+  ],
+  "after": {
+   "cat": "The grey tabby cat sits alertly beside the bowl of oranges, its tail twitching slightly."
+  }
+ },
+ "t_kitchen_kettle/2": {
+  "steps": [
+   {
+    "sentence": "The white blinds slide down from the top edge of the window and settle fully closed, covering the glass.",
+    "acts_on": [
+     "blinds"
+    ],
+    "result": "The white blinds are now fully closed, obscuring the window.",
+    "guard": {
+     "question": "Are the white blinds fully closed?",
+     "answer": "yes"
+    },
+    "duration": 2.5
+   }
+  ],
+  "when": null,
+  "moves": [
+   "blinds"
+  ],
+  "after": {
+   "blinds": "The white blinds remain fully closed, covering the window from top to bottom, with no visible gap."
+  }
+ },
+ "t_kitchen_kettle/3": {
+  "steps": [
+   {
+    "sentence": "The grey cat jumps down from the wooden counter toward the floor; the grey cat walks toward the bottom edge of the frame and exits the kitchen.",
+    "acts_on": [
+     "cat"
+    ],
+    "result": "The grey cat is no longer visible in the kitchen.",
+    "guard": {
+     "question": "Is the cat still in the kitchen?",
+     "answer": "no"
+    },
+    "duration": 3.5,
+    "merged": 2
+   }
+  ],
+  "when": null,
+  "moves": [
+   "cat"
+  ],
+  "after": {}
+ },
+ "t_library_book/0": {
+  "steps": [
+   {
+    "sentence": "The green desk lamp switches off.",
+    "acts_on": [
+     "green_desk_lamp"
+    ],
+    "result": "The green desk lamp is now off.",
+    "guard": {
+     "question": "Is the green desk lamp off?",
+     "answer": "yes"
+    },
+    "duration": 0.75
+   }
+  ],
+  "when": null,
+  "moves": [
+   "green_desk_lamp"
+  ],
+  "after": {
+   "green_desk_lamp": "The green desk lamp remains off, casting no light on the reading table."
+  }
+ },
+ "t_library_book/1": {
+  "steps": [
+   {
+    "sentence": "The red book snaps shut with a quick motion, its cover closing over the pages.",
+    "acts_on": [
+     "open_red_book"
+    ],
+    "result": "The red book is now closed, lying flat on the reading table.",
+    "guard": {
+     "question": "Is the red book closed?",
+     "answer": "yes"
+    },
+    "duration": 0.75
+   }
+  ],
+  "when": null,
+  "moves": [
+   "open_red_book"
+  ],
+  "after": {
+   "open_red_book": "The red book remains closed on the reading table, its cover flat and still."
+  }
+ },
+ "t_library_book/2": {
+  "steps": [
+   {
+    "sentence": "A black cat jumps onto the reading table and curls up next to the open red book.",
+    "acts_on": [
+     "black_cat"
+    ],
+    "result": "A black cat is curled up on the reading table beside the open red book, under the glowing green desk lamp.",
+    "guard": {
+     "question": "Is a black cat curled up on the reading table?",
+     "answer": "yes"
+    },
+    "duration": 2.5
+   }
+  ],
+  "when": null,
+  "moves": [
+   "black_cat"
+  ],
+  "after": {
+   "black_cat": "The black cat remains curled up on the reading table beside the open red book, its tail slightly twitching, eyes half-closed under the glow of the green lamp."
+  }
+ },
+ "t_library_book/3": {
+  "steps": [
+   {
+    "sentence": "The black cat stretches its front legs forward and opens its mouth wide in a yawn; the black cat curls its body into a compact shape, tucking its paws under its chest.",
+    "acts_on": [
+     "black_cat"
+    ],
+    "result": "The black cat is curled up, paws tucked under its chest, resting.",
+    "guard": {
+     "question": "Is the black cat curled up with paws tucked under its chest?",
+     "answer": "yes"
+    },
+    "duration": 3.5,
+    "merged": 2
+   }
+  ],
+  "when": null,
+  "moves": [
+   "black_cat"
+  ],
+  "after": {
+   "black_cat": "The black cat is curled up on the reading table, paws tucked under its chest, eyes half-closed, occasionally blinking slowly."
+  }
+ },
+ "t_aquarium_fish/0": {
+  "steps": [
+   {
+    "sentence": "The lid of the closed treasure chest lifts open, revealing its interior.",
+    "acts_on": [
+     "treasure_chest_lid"
+    ],
+    "result": "The treasure chest lid is now open, resting at an angle.",
+    "guard": {
+     "question": "Is the treasure chest lid open?",
+     "answer": "yes"
+    },
+    "duration": 1.5
+   },
+   {
+    "sentence": "Bubbles stream out from the opening of the treasure chest, rising toward the water surface.",
+    "acts_on": [
+     "bubbles"
+    ],
+    "result": "A stream of bubbles rises from the open treasure chest, visible against the clear water.",
+    "guard": {
+     "question": "Are bubbles rising from the treasure chest?",
+     "answer": "yes"
+    },
+    "duration": 2.0
+   }
+  ],
+  "when": null,
+  "moves": [
+   "bubbles",
+   "treasure_chest_lid"
+  ],
+  "after": {
+   "treasure_chest_lid": "The treasure chest lid remains open at an angle, resting on the gravel.",
+   "bubbles": "Bubbles continue to rise from the open treasure chest, gradually dispersing near the water surface."
+  }
+ },
+ "t_aquarium_fish/1": {
+  "steps": [
+   {
+    "sentence": "A bright blue fish swims into the aquarium from the top edge and positions itself near the green plants.",
+    "acts_on": [
+     "blue_fish"
+    ],
+    "result": "A bright blue fish is now visible near the green plants in the aquarium.",
+    "guard": {
+     "question": "Is a bright blue fish visible near the green plants?",
+     "answer": "yes"
+    },
+    "duration": 2.5
+   }
+  ],
+  "when": null,
+  "moves": [
+   "blue_fish"
+  ],
+  "after": {
+   "blue_fish": "A bright blue fish remains near the green plants, gently drifting with subtle movements."
+  }
+ },
+ "t_aquarium_fish/2": {
+  "steps": [
+   {
+    "sentence": "The aquarium light changes to a deep blue night light, bathing the scene in cool blue tones.",
+    "acts_on": [
+     "aquarium_light"
+    ],
+    "result": "The aquarium is now lit with a deep blue night light.",
+    "guard": {
+     "question": "Is the aquarium light deep blue night light?",
+     "answer": "yes"
+    },
+    "duration": 1.5
+   }
+  ],
+  "when": null,
+  "moves": [
+   "aquarium_light"
+  ],
+  "after": {
+   "aquarium_light": "The aquarium light remains a deep blue night light, casting blue reflections on the water and gravel."
+  }
+ },
+ "t_aquarium_fish/3": {
+  "steps": [
+   {
+    "sentence": "The orange goldfish swims in a quick circle around its position, then returns to the same spot on the gravel.",
+    "acts_on": [
+     "goldfish"
+    ],
+    "result": "The orange goldfish is back in its original position on the gravel, having completed a quick circular motion.",
+    "guard": {
+     "question": "Is the goldfish back in its original position on the gravel?",
+     "answer": "yes"
+    },
+    "duration": 2.0
+   }
+  ],
+  "when": null,
+  "moves": [
+   "goldfish"
+  ],
+  "after": {
+   "goldfish": "The orange goldfish rests near the treasure chest, gently twitching its tail."
+  }
+ },
+ "t_attic_trunk/0": {
+  "steps": [
+   {
+    "sentence": "The lid of the wooden trunk creaks open as it lifts upward from the trunk’s body.",
+    "acts_on": [
+     "trunk_lid"
+    ],
+    "result": "The trunk lid is now open, revealing the inside of the trunk.",
+    "guard": {
+     "question": "Is the trunk lid open?",
+     "answer": "yes"
+    },
+    "duration": 1.5
+   }
+  ],
+  "when": null,
+  "moves": [
+   "trunk_lid"
+  ],
+  "after": {
+   "trunk": "The wooden trunk stands with its lid open, revealing its interior, still in the center of the attic floor."
+  }
+ },
+ "t_attic_trunk/1": {
+  "steps": [
+   {
+    "sentence": "Night falls, and moonlight streams through the small round window, casting a pale glow on the floorboards and the closed wooden trunk.",
+    "acts_on": [],
+    "result": "The attic is now at night, illuminated by moonlight filtering through the round window.",
+    "guard": {
+     "question": "Is the time of day night?",
+     "answer": "yes"
+    },
+    "duration": 3.0
+   }
+  ],
+  "when": null,
+  "moves": [],
+  "after": {}
+ },
+ "t_attic_trunk/2": {
+  "steps": [
+   {
+    "sentence": "A barn owl flies in from the top edge of the frame and perches on the edge of the closed wooden trunk.",
+    "acts_on": [
+     "owl"
+    ],
+    "result": "A barn owl is perched on the edge of the closed wooden trunk, facing toward the camera.",
+    "guard": {
+     "question": "Is the barn owl perched on the edge of the trunk?",
+     "answer": "yes"
+    },
+    "duration": 3.0
+   }
+  ],
+  "when": null,
+  "moves": [
+   "owl"
+  ],
+  "after": {
+   "owl": "The barn owl sits still on the edge of the trunk, head slightly turned, one eye blinking slowly."
+  }
+ },
+ "t_attic_trunk/3": {
+  "steps": [
+   {
+    "sentence": "The owl turns its head around to look backward, then smoothly returns its head to face forward.",
+    "acts_on": [
+     "owl"
+    ],
+    "result": "The owl is facing forward, its head turned back and forth in a smooth motion.",
+    "guard": {
+     "question": "Is the owl facing forward?",
+     "answer": "yes"
+    },
+    "duration": 2.5
+   }
+  ],
+  "when": null,
+  "moves": [
+   "owl"
+  ],
+  "after": {
+   "owl": "The owl faces forward, its head still slightly turned from the turn, and blinks slowly."
+  }
+ },
+ "t_arctic_igloo/0": {
+  "steps": [
+   {
+    "sentence": "A polar bear walks in from the left edge of the frame and stops beside the igloo.",
+    "acts_on": [
+     "polar_bear"
+    ],
+    "result": "A polar bear stands beside the igloo on the snowfield, facing toward the camera.",
+    "guard": {
+     "question": "Is a polar bear visible beside the igloo?",
+     "answer": "yes"
+    },
+    "duration": 3.0
+   }
+  ],
+  "when": null,
+  "moves": [
+   "polar_bear"
+  ],
+  "after": {
+   "polar_bear": "The polar bear stands beside the igloo, head slightly turned, looking around with its mouth slightly open."
+  }
+ },
+ "t_arctic_igloo/1": {
+  "steps": [
+   {
+    "sentence": "The sky darkens as night falls, transitioning from clear daytime to a deep twilight blue; green northern lights begin to shimmer across the sky, arcing in soft waves above the igloo.",
+    "acts_on": [],
+    "result": "The sky now displays green auroras, dancing gently in the night above the igloo.",
+    "guard": {
+     "question": "Are green northern lights visible in the sky above the igloo?",
+     "answer": "yes"
+    },
+    "duration": 6.0,
+    "merged": 2
+   }
+  ],
+  "when": null,
+  "moves": [],
+  "after": {}
+ },
+ "t_arctic_igloo/2": {
+  "steps": [
+   {
+    "sentence": "A red flag on a pole is planted in the snow next to the igloo.",
+    "acts_on": [
+     "flag_pole"
+    ],
+    "result": "A red flag on a pole is planted in the snow next to the igloo.",
+    "guard": {
+     "question": "Is a red flag on a pole visible planted in the snow next to the igloo?",
+     "answer": "yes"
+    },
+    "duration": 1.5
+   }
+  ],
+  "when": null,
+  "moves": [
+   "flag_pole"
+  ],
+  "after": {
+   "flag_pole": "A red flag on a pole stands planted in the snow next to the igloo, slightly angled from the wind, its fabric fluttering gently."
+  }
+ },
+ "t_arctic_igloo/3": {
+  "steps": [
+   {
+    "sentence": "The polar bear walks toward the bottom edge of the frame and exits view.",
+    "acts_on": [
+     "polar_bear"
+    ],
+    "result": "The polar bear is no longer visible in the frame.",
+    "guard": {
+     "question": "Is the polar bear out of view?",
+     "answer": "yes"
+    },
+    "duration": 3.0
+   }
+  ],
+  "when": null,
+  "moves": [
+   "polar_bear"
+  ],
+  "after": {}
+ },
+ "t_garden_shed/0": {
+  "steps": [
+   {
+    "sentence": "The wooden shed door swings open toward the camera.",
+    "acts_on": [
+     "shed_door"
+    ],
+    "result": "The shed door is now open, revealing the interior of the shed.",
+    "guard": {
+     "question": "Is the shed door open?",
+     "answer": "yes"
+    },
+    "duration": 1.5
+   }
+  ],
+  "when": null,
+  "moves": [
+   "shed_door"
+  ],
+  "after": {
+   "shed_door": "The shed door stands open, its hinges slightly creaking, revealing the dark interior of the shed."
+  }
+ },
+ "t_garden_shed/1": {
+  "steps": [
+   {
+    "sentence": "The wheelbarrow tips over to its left, spilling soil onto the path.",
+    "acts_on": [
+     "wheelbarrow"
+    ],
+    "result": "The wheelbarrow lies on its side, its wheels off the ground, with soil spilled across the path.",
+    "guard": {
+     "question": "Is the wheelbarrow lying on its side?",
+     "answer": "yes"
+    },
+    "duration": 2.5
+   }
+  ],
+  "when": null,
+  "moves": [
+   "wheelbarrow"
+  ],
+  "after": {
+   "wheelbarrow": "The wheelbarrow lies on its side, its wheels off the ground, with soil spilled across the path."
+  }
+ },
+ "t_garden_shed/2": {
+  "steps": [
+   {
+    "sentence": "A red robin lands on the handle of the upright wheelbarrow.",
+    "acts_on": [
+     "robin"
+    ],
+    "result": "A red robin is perched on the handle of the wheelbarrow.",
+    "guard": {
+     "question": "Is a red robin perched on the handle of the wheelbarrow?",
+     "answer": "yes"
+    },
+    "duration": 1.5
+   }
+  ],
+  "when": null,
+  "moves": [
+   "robin"
+  ],
+  "after": {
+   "robin": "The red robin remains perched on the handle of the wheelbarrow, head slightly turned, looking around."
+  }
+ },
+ "t_garden_shed/3": {
+  "steps": [
+   {
+    "sentence": "The sky begins to darken as the sun dips below the horizon, casting a warm orange glow across the garden.",
+    "acts_on": [],
+    "result": "The sky is now glowing orange, and the garden is bathed in warm, fading daylight.",
+    "guard": {
+     "question": "Is the sky glowing orange?",
+     "answer": "yes"
+    },
+    "duration": 3.0
+   }
+  ],
+  "when": null,
+  "moves": [],
+  "after": {}
+ },
+ "t_art_studio/0": {
+  "steps": [
+   {
+    "sentence": "The canvas transforms from blank white to a vibrant painting of colorful flowers.",
+    "acts_on": [
+     "canvas"
+    ],
+    "result": "The canvas is now fully covered with a colorful painting of flowers.",
+    "guard": {
+     "question": "Is the canvas covered with colorful flowers?",
+     "answer": "yes"
+    },
+    "duration": 3.0
+   }
+  ],
+  "when": null,
+  "moves": [
+   "canvas"
+  ],
+  "after": {
+   "canvas": "The canvas remains covered with a colorful painting of flowers, slightly textured from brushstrokes, and stands upright on the easel."
+  }
+ },
+ "t_art_studio/1": {
+  "steps": [
+   {
+    "sentence": "A tabby cat leaps from the floor toward the wooden stool and lands on its seat.",
+    "acts_on": [
+     "cat"
+    ],
+    "result": "A tabby cat is sitting on the wooden stool.",
+    "guard": {
+     "question": "Is a tabby cat sitting on the wooden stool?",
+     "answer": "yes"
+    },
+    "duration": 1.5
+   }
+  ],
+  "when": null,
+  "moves": [
+   "cat"
+  ],
+  "after": {
+   "cat": "A tabby cat sits upright on the wooden stool, tail curled around its body, head turned slightly to the right, eyes half-closed as if resting."
+  }
+ },
+ "t_art_studio/2": {
+  "steps": [
+   {
+    "sentence": "Evening falls and a warm lamp is placed on the table, its light turning on to cast a soft glow across the studio.",
+    "acts_on": [
+     "lamp"
+    ],
+    "result": "The lamp is now lit, casting a warm, golden light that illuminates the canvas, stool, and table, while the daylight fades from the scene.",
+    "guard": {
+     "question": "Is the lamp lit and casting light on the table and canvas?",
+     "answer": "yes"
+    },
+    "duration": 3.0
+   }
+  ],
+  "when": null,
+  "moves": [
+   "lamp"
+  ],
+  "after": {
+   "lamp": "The warm lamp sits on the table, glowing steadily and casting a soft, golden light across the canvas and surrounding objects."
+  }
+ }
+}

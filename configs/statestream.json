@@ -1,0 +1,14 @@
+{
+  "region_thr": 0.5,
+  "commit_delay": 6,
+  "ent_frames": 3,
+  "beta_old": 5.0,
+  "beta_ent": 5.0,
+  "ent_gamma": 1.0,
+  "bind_beta": 5.0,
+  "route_eps": 0.001,
+  "lead_step": 3.0,
+  "lead_speed": 5.0,
+  "leash": 0.7,
+  "release_lo": 0.3
+}
