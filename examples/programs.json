@@ -1,6 +1,6 @@
 [
  {
-  "id": "t_kitchen_kettle",
+  "id": "kitchen_cat",
   "scene": "A bright kitchen: a silver kettle sits on the stove, a wooden bowl of oranges on the counter, and a window with open white blinds above the sink.",
   "steps": [
    {
@@ -45,97 +45,7 @@
   "program": "kitchen_counter = Thing(\"counter\", at=\"kitchen\")\nstove = Thing(\"gas stove\", at=\"kitchen counter\")\nkettle = Thing(\"silver kettle\", at=\"on the stove\")\nbowl = Thing(\"wooden bowl\", at=\"on the counter\")\noranges = Thing(\"oranges\", at=\"in the bowl\")\nwindow = Thing(\"window\", at=\"above the sink\")\nblinds = Thing(\"white blinds\", at=\"on the window\")\nworld.light = \"bright\"\nworld.time_of_day = \"day\"\n\n# 3 s: The kettle starts to boil and white steam pours from its spout.\nkettle.act(\"starts to boil\", seconds=3)\nkettle.steam = \"white steam pouring from the spout\"\nverify(\"Is white steam pouring from the kettle's spout?\", \"yes\")\n\n# 10 s: A grey tabby cat jumps up onto the counter and sits beside the bowl of oranges.\ncat = Creature(\"grey tabby cat\", at=\"on the counter\")\ncat.at = \"beside the bowl\"\nverify(\"Is there a grey tabby cat on the counter?\", \"yes\")\n\n# 17 s: The white blinds come down and cover the window.\nblinds.act(\"come down and cover the window\", seconds=3)\nblinds.position = \"closed\"\nverify(\"Are the white blinds covering the window?\", \"yes\")\n\n# 24 s: The grey cat jumps down from the counter and leaves the kitchen.\ncat.act(\"jumps down and leaves the kitchen\", seconds=3)\ndel cat\nverify(\"Is there a grey tabby cat on the counter?\", \"no\")"
  },
  {
-  "id": "t_library_book",
-  "scene": "A quiet library: tall wooden bookshelves and a reading table with an open red book and a glowing green desk lamp.",
-  "steps": [
-   {
-    "t": null,
-    "cmd": null,
-    "diff": "library = Thing(\"quiet library\")\nbookshelf = Thing(\"tall wooden bookshelves\", at=\"along the walls\")\nreading_table = Thing(\"reading table\", at=\"center of room\")\nopen_red_book = Thing(\"open red book\", at=\"on the reading table\")\ngreen_desk_lamp = Thing(\"glowing green desk lamp\", at=\"on the reading table\")\nworld.time_of_day = \"evening\"\nworld.light = \"soft indoor light\"\nworld.weather = \"clear\"",
-    "repairs": []
-   },
-   {
-    "t": 3,
-    "cmd": "The green desk lamp switches off.",
-    "cmd_resolved": "The green desk lamp switches off.",
-    "branch": null,
-    "diff": "green_desk_lamp.act(\"switches off\", seconds=1)\ngreen_desk_lamp.light = \"off\"\nverify(\"Is the green desk lamp glowing?\", \"no\")",
-    "repairs": []
-   },
-   {
-    "t": 10,
-    "cmd": "The red book snaps shut.",
-    "cmd_resolved": "The red book snaps shut.",
-    "branch": null,
-    "diff": "open_red_book.act(\"snaps shut\", seconds=1)\nopen_red_book.state = \"closed\"\nverify(\"Is the red book open?\", \"no\")",
-    "repairs": []
-   },
-   {
-    "t": 17,
-    "cmd": "A black cat jumps onto the reading table and curls up next to the book.",
-    "cmd_resolved": "A black cat jumps onto the reading table and curls up next to the book.",
-    "branch": null,
-    "diff": "black_cat = Creature(\"black cat\", at=\"on the reading table\")\nblack_cat.act(\"jumps onto the table and curls up\", seconds=2)\nverify(\"Is there a black cat on the reading table?\", \"yes\")",
-    "repairs": []
-   },
-   {
-    "t": 24,
-    "cmd": "The black cat stretches its front legs and yawns, then curls up again.",
-    "cmd_resolved": "The black cat stretches its front legs and yawns, then curls up again.",
-    "branch": null,
-    "diff": "black_cat.act(\"stretches front legs and yawns\", seconds=2)\nblack_cat.act(\"curls up again\", seconds=1)",
-    "repairs": []
-   }
-  ],
-  "program": "library = Thing(\"quiet library\")\nbookshelf = Thing(\"tall wooden bookshelves\", at=\"along the walls\")\nreading_table = Thing(\"reading table\", at=\"center of room\")\nopen_red_book = Thing(\"open red book\", at=\"on the reading table\")\ngreen_desk_lamp = Thing(\"glowing green desk lamp\", at=\"on the reading table\")\nworld.time_of_day = \"evening\"\nworld.light = \"soft indoor light\"\nworld.weather = \"clear\"\n\n# 3 s: The green desk lamp switches off.\ngreen_desk_lamp.act(\"switches off\", seconds=1)\ngreen_desk_lamp.light = \"off\"\nverify(\"Is the green desk lamp glowing?\", \"no\")\n\n# 10 s: The red book snaps shut.\nopen_red_book.act(\"snaps shut\", seconds=1)\nopen_red_book.state = \"closed\"\nverify(\"Is the red book open?\", \"no\")\n\n# 17 s: A black cat jumps onto the reading table and curls up next to the book.\nblack_cat = Creature(\"black cat\", at=\"on the reading table\")\nblack_cat.act(\"jumps onto the table and curls up\", seconds=2)\nverify(\"Is there a black cat on the reading table?\", \"yes\")\n\n# 24 s: The black cat stretches its front legs and yawns, then curls up again.\nblack_cat.act(\"stretches front legs and yawns\", seconds=2)\nblack_cat.act(\"curls up again\", seconds=1)"
- },
- {
-  "id": "t_aquarium_fish",
-  "scene": "A home aquarium lit with white light: clear water, green plants, a closed treasure chest on the gravel, and one orange goldfish.",
-  "steps": [
-   {
-    "t": null,
-    "cmd": null,
-    "diff": "aquarium = Thing(\"home aquarium\", at=\"center of room\")\nwater = Thing(\"clear water\", at=\"in the aquarium\")\nplants = Thing(\"green plants\", at=\"in the water\")\ntreasure_chest = Thing(\"closed treasure chest\", at=\"on the gravel\")\ngoldfish = Creature(\"orange goldfish\", at=\"in the water\")\nworld.light = \"white light\"\nworld.time_of_day = \"day\"",
-    "repairs": []
-   },
-   {
-    "t": 3,
-    "cmd": "The lid of the treasure chest opens and bubbles stream out.",
-    "cmd_resolved": "The lid of the treasure chest opens and bubbles stream out.",
-    "branch": null,
-    "diff": "treasure_chest_lid = Part(\"lid\", of=treasure_chest)\ntreasure_chest_lid.act(\"opens\", seconds=2)\ntreasure_chest_lid.state = \"open\"\nbubbles = Thing(\"bubbles\", at=\"in the water\")\nverify(\"Is the treasure chest lid open?\", \"yes\")\nverify(\"Are bubbles visible in the water?\", \"yes\")",
-    "repairs": []
-   },
-   {
-    "t": 10,
-    "cmd": "A bright blue fish swims in and stays near the plants.",
-    "cmd_resolved": "A bright blue fish swims in and stays near the plants.",
-    "branch": null,
-    "diff": "blue_fish = Creature(\"bright blue fish\", at=\"in the water\")\nblue_fish.act(\"swims in and stays near the plants\", seconds=3)\nverify(\"Is there a bright blue fish in the water?\", \"yes\")",
-    "repairs": []
-   },
-   {
-    "t": 17,
-    "cmd": "The aquarium light changes to a deep blue night light.",
-    "cmd_resolved": "The aquarium light changes to a deep blue night light.",
-    "branch": null,
-    "diff": "aquarium_light = Part(\"aquarium light\", of=aquarium)\naquarium_light.act(\"changes to deep blue night light\", seconds=3)\nworld.light = \"deep blue night light\"\nverify(\"Is the aquarium light deep blue?\", \"yes\")",
-    "repairs": []
-   },
-   {
-    "t": 24,
-    "cmd": "The orange goldfish swims a quick circle and returns to where it was.",
-    "cmd_resolved": "The orange goldfish swims a quick circle and returns to where it was.",
-    "branch": null,
-    "diff": "goldfish.act(\"swims a quick circle\", seconds=3)\nverify(\"Is the orange goldfish in the water?\", \"yes\")",
-    "repairs": []
-   }
-  ],
-  "program": "aquarium = Thing(\"home aquarium\", at=\"center of room\")\nwater = Thing(\"clear water\", at=\"in the aquarium\")\nplants = Thing(\"green plants\", at=\"in the water\")\ntreasure_chest = Thing(\"closed treasure chest\", at=\"on the gravel\")\ngoldfish = Creature(\"orange goldfish\", at=\"in the water\")\nworld.light = \"white light\"\nworld.time_of_day = \"day\"\n\n# 3 s: The lid of the treasure chest opens and bubbles stream out.\ntreasure_chest_lid = Part(\"lid\", of=treasure_chest)\ntreasure_chest_lid.act(\"opens\", seconds=2)\ntreasure_chest_lid.state = \"open\"\nbubbles = Thing(\"bubbles\", at=\"in the water\")\nverify(\"Is the treasure chest lid open?\", \"yes\")\nverify(\"Are bubbles visible in the water?\", \"yes\")\n\n# 10 s: A bright blue fish swims in and stays near the plants.\nblue_fish = Creature(\"bright blue fish\", at=\"in the water\")\nblue_fish.act(\"swims in and stays near the plants\", seconds=3)\nverify(\"Is there a bright blue fish in the water?\", \"yes\")\n\n# 17 s: The aquarium light changes to a deep blue night light.\naquarium_light = Part(\"aquarium light\", of=aquarium)\naquarium_light.act(\"changes to deep blue night light\", seconds=3)\nworld.light = \"deep blue night light\"\nverify(\"Is the aquarium light deep blue?\", \"yes\")\n\n# 24 s: The orange goldfish swims a quick circle and returns to where it was.\ngoldfish.act(\"swims a quick circle\", seconds=3)\nverify(\"Is the orange goldfish in the water?\", \"yes\")"
- },
- {
-  "id": "t_attic_trunk",
+  "id": "attic_trunk_owl",
   "scene": "A dim attic in daytime: a closed wooden trunk on the floorboards, a small round window, and old boxes in the corner.",
   "steps": [
    {
@@ -180,138 +90,98 @@
   "program": "attic = Thing(\"wooden floorboards\", at=\"attic\")\ntrunk = Thing(\"closed wooden trunk\", at=\"on the floorboards\")\nwindow = Thing(\"small round window\", at=\"wall\")\nboxes = Thing(\"old boxes\", at=\"corner\")\nworld.time_of_day = \"daytime\"\nworld.light = \"dim\"\n\n# 3 s: The lid of the wooden trunk creaks open.\ntrunk_lid = Part(\"wooden lid\", of=trunk)\ntrunk_lid.act(\"creaks open\", seconds=2)\ntrunk.lid_state = \"open\"\nverify(\"Is the trunk lid open?\", \"yes\")\n\n# 10 s: Night falls and moonlight shines through the round window.\nworld.time_of_day = \"night\"\nworld.light = \"moonlight\"\nverify(\"Is it nighttime?\", \"yes\")\nverify(\"Is moonlight shining through the round window?\", \"yes\")\n\n# 17 s: A barn owl flies in and perches on the edge of the trunk.\nowl = Creature(\"barn owl\", at=\"edge of the trunk\")\nowl.act(\"flies in and perches\", seconds=3)\nverify(\"Is there a barn owl perched on the edge of the trunk?\", \"yes\")\n\n# 24 s: The owl turns its head around, then looks forward again.\nowl.act(\"turns head around, then looks forward\", seconds=3)"
  },
  {
-  "id": "t_arctic_igloo",
-  "scene": "An igloo on the snow under a clear daytime sky, with a wide flat snowfield around it.",
+  "id": "town_square_arrival",
+  "scene": "A town square with a stone fountain and an empty wooden bench, on a sunny afternoon.",
   "steps": [
    {
     "t": null,
     "cmd": null,
-    "diff": "igloo = Thing(\"snow igloo\", at=\"center of snowfield\")\nsnowfield = Thing(\"wide flat snowfield\", at=\"around the igloo\")\nworld.sky = \"clear daytime\"",
+    "diff": "fountain = Thing(\"stone fountain\", at=\"center of town square\")\nbench = Thing(\"empty wooden bench\", at=\"near the fountain\")\nworld.time_of_day = \"afternoon\"\nworld.weather = \"sunny\"",
     "repairs": []
    },
    {
-    "t": 3,
-    "cmd": "A polar bear walks in and stops beside the igloo.",
-    "cmd_resolved": "A polar bear walks in and stops beside the igloo.",
+    "t": 4,
+    "cmd": "A woman in a blue coat walks in and stands by the fountain.",
+    "cmd_resolved": "A woman in a blue coat walks in and stands by the fountain.",
     "branch": null,
-    "diff": "polar_bear = Creature(\"polar bear\", at=\"beside the igloo\")\npolar_bear.act(\"walks in and stops\", seconds=3)\nverify(\"Is there a polar bear beside the igloo?\", \"yes\")",
+    "diff": "woman = Creature(\"woman in blue coat\", at=\"by the fountain\")\nverify(\"Is there a woman in a blue coat by the fountain?\", \"yes\")",
     "repairs": []
    },
    {
-    "t": 10,
-    "cmd": "Night falls and green northern lights appear in the sky.",
-    "cmd_resolved": "Night falls and green northern lights appear in the sky.",
-    "branch": null,
-    "diff": "world.time_of_day = \"night\"\nworld.sky = \"northern lights\"\nverify(\"Is the sky clear daytime?\", \"no\")\nverify(\"Are green northern lights in the sky?\", \"yes\")",
-    "repairs": []
-   },
-   {
-    "t": 17,
-    "cmd": "A red flag on a pole is planted in the snow next to the igloo.",
-    "cmd_resolved": "A red flag on a pole is planted in the snow next to the igloo.",
-    "branch": null,
-    "diff": "flag_pole = Thing(\"red flag on a pole\", at=\"next to the igloo\")\nflag_pole.act(\"planted in the snow\", seconds=3)\nverify(\"Is there a red flag on a pole next to the igloo?\", \"yes\")",
-    "repairs": []
-   },
-   {
-    "t": 24,
-    "cmd": "The polar bear walks away out of view.",
-    "cmd_resolved": "The polar bear walks away out of view.",
-    "branch": null,
-    "diff": "polar_bear.act(\"walks away out of view\", seconds=3)\ndel polar_bear\nverify(\"Is there a polar bear beside the igloo?\", \"no\")",
-    "repairs": []
-   }
-  ],
-  "program": "igloo = Thing(\"snow igloo\", at=\"center of snowfield\")\nsnowfield = Thing(\"wide flat snowfield\", at=\"around the igloo\")\nworld.sky = \"clear daytime\"\n\n# 3 s: A polar bear walks in and stops beside the igloo.\npolar_bear = Creature(\"polar bear\", at=\"beside the igloo\")\npolar_bear.act(\"walks in and stops\", seconds=3)\nverify(\"Is there a polar bear beside the igloo?\", \"yes\")\n\n# 10 s: Night falls and green northern lights appear in the sky.\nworld.time_of_day = \"night\"\nworld.sky = \"northern lights\"\nverify(\"Is the sky clear daytime?\", \"no\")\nverify(\"Are green northern lights in the sky?\", \"yes\")\n\n# 17 s: A red flag on a pole is planted in the snow next to the igloo.\nflag_pole = Thing(\"red flag on a pole\", at=\"next to the igloo\")\nflag_pole.act(\"planted in the snow\", seconds=3)\nverify(\"Is there a red flag on a pole next to the igloo?\", \"yes\")\n\n# 24 s: The polar bear walks away out of view.\npolar_bear.act(\"walks away out of view\", seconds=3)\ndel polar_bear\nverify(\"Is there a polar bear beside the igloo?\", \"no\")"
- },
- {
-  "id": "t_garden_shed",
-  "scene": "A garden in daylight: a wooden shed with its door closed, a wheelbarrow full of soil standing upright, and a bed of red tulips.",
-  "steps": [
-   {
-    "t": null,
-    "cmd": null,
-    "diff": "shed = Thing(\"wooden shed\", at=\"garden\")\nshed_door = Part(\"closed wooden door\", of=shed)\nwheelbarrow = Thing(\"metal wheelbarrow\", at=\"garden\")\nwheelbarrow.soil = \"full of dark soil\"\ntulip_bed = Thing(\"bed of red tulips\", at=\"garden\")\nworld.time_of_day = \"daylight\"",
-    "repairs": []
-   },
-   {
-    "t": 3,
-    "cmd": "The shed door swings open.",
-    "cmd_resolved": "The shed door swings open.",
-    "branch": null,
-    "diff": "shed_door.act(\"swings open\", seconds=2)\nshed_door.state = \"open\"\nverify(\"Is the shed door open?\", \"yes\")",
-    "repairs": []
-   },
-   {
-    "t": 10,
-    "cmd": "The wheelbarrow tips over and soil spills onto the path.",
-    "cmd_resolved": "The wheelbarrow tips over and soil spills onto the path.",
-    "branch": null,
-    "diff": "wheelbarrow.act(\"tips over\", seconds=3)\nwheelbarrow.soil = \"spilled on the path\"\nverify(\"Is soil spilled on the path?\", \"yes\")",
-    "repairs": []
-   },
-   {
-    "t": 17,
-    "cmd": "A robin lands on the handle of the wheelbarrow.",
-    "cmd_resolved": "A robin lands on the handle of the wheelbarrow.",
-    "branch": null,
-    "diff": "robin = Creature(\"red robin\", at=\"on the wheelbarrow handle\")\nverify(\"Is a red robin on the wheelbarrow handle?\", \"yes\")",
-    "repairs": []
-   },
-   {
-    "t": 24,
-    "cmd": "The sun sets and the garden glows orange.",
-    "cmd_resolved": "The sun sets and the garden glows orange.",
-    "branch": null,
-    "diff": "world.time_of_day = \"sunset\"\nworld.sky = \"glowing orange\"\nverify(\"Is the sky glowing orange?\", \"yes\")",
-    "repairs": []
-   }
-  ],
-  "program": "shed = Thing(\"wooden shed\", at=\"garden\")\nshed_door = Part(\"closed wooden door\", of=shed)\nwheelbarrow = Thing(\"metal wheelbarrow\", at=\"garden\")\nwheelbarrow.soil = \"full of dark soil\"\ntulip_bed = Thing(\"bed of red tulips\", at=\"garden\")\nworld.time_of_day = \"daylight\"\n\n# 3 s: The shed door swings open.\nshed_door.act(\"swings open\", seconds=2)\nshed_door.state = \"open\"\nverify(\"Is the shed door open?\", \"yes\")\n\n# 10 s: The wheelbarrow tips over and soil spills onto the path.\nwheelbarrow.act(\"tips over\", seconds=3)\nwheelbarrow.soil = \"spilled on the path\"\nverify(\"Is soil spilled on the path?\", \"yes\")\n\n# 17 s: A robin lands on the handle of the wheelbarrow.\nrobin = Creature(\"red robin\", at=\"on the wheelbarrow handle\")\nverify(\"Is a red robin on the wheelbarrow handle?\", \"yes\")\n\n# 24 s: The sun sets and the garden glows orange.\nworld.time_of_day = \"sunset\"\nworld.sky = \"glowing orange\"\nverify(\"Is the sky glowing orange?\", \"yes\")"
- },
- {
-  "id": "t_art_studio",
-  "scene": "An art studio in daylight: a large blank white canvas on an easel, a wooden stool, and a table with paint pots.",
-  "steps": [
-   {
-    "t": null,
-    "cmd": null,
-    "diff": "easel = Thing(\"wooden easel\", at=\"center of room\")\ncanvas = Thing(\"blank white canvas\", at=\"on the easel\")\nstool = Thing(\"wooden stool\", at=\"near the easel\")\ntable = Thing(\"wooden table\", at=\"right side of room\")\npaint_pots = Thing(\"paint pots\", at=\"on the table\")\nworld.time_of_day = \"daylight\"",
-    "repairs": []
-   },
-   {
-    "t": 3,
-    "cmd": "The white canvas becomes covered with a colourful painting of flowers.",
-    "cmd_resolved": "The white canvas becomes covered with a colourful painting of flowers.",
-    "branch": null,
-    "diff": "canvas.act(\"becomes covered with colorful flowers\", seconds=3)\ncanvas.painting = \"colorful flowers\"\nverify(\"Is the canvas covered with a painting?\", \"yes\")",
-    "repairs": []
-   },
-   {
-    "t": 10,
-    "cmd": "A tabby cat jumps onto the wooden stool and sits.",
-    "cmd_resolved": "A tabby cat jumps onto the wooden stool and sits.",
-    "branch": null,
-    "diff": "cat = Creature(\"tabby cat\", at=\"on the stool\")\nverify(\"Is there a tabby cat on the stool?\", \"yes\")",
-    "repairs": []
-   },
-   {
-    "t": 17,
-    "cmd": "Evening falls and the room is lit by a warm lamp.",
-    "cmd_resolved": "Evening falls and the room is lit by a warm lamp.",
-    "branch": null,
-    "diff": "world.time_of_day = \"evening\"\nlamp = Thing(\"warm lamp\", at=\"room\")\nlamp.light = \"on\"\nverify(\"Is the room lit by a warm lamp?\", \"yes\")",
-    "repairs": []
-   },
-   {
-    "t": 24,
+    "t": 12,
     "cmd": "Nothing else changes.",
     "cmd_resolved": "Nothing else changes.",
     "branch": null,
-    "diff": "verify(\"Is the canvas covered with a painting?\", \"yes\")\nverify(\"Is there a tabby cat on the stool?\", \"yes\")\nverify(\"Is the room lit by a warm lamp?\", \"yes\")",
+    "diff": "verify(\"Is there a woman in a blue coat by the fountain?\", \"yes\")",
+    "repairs": []
+   },
+   {
+    "t": 20,
+    "cmd": "The person who just arrived sits down on the bench.",
+    "cmd_resolved": "The person who just arrived sits down on the bench.",
+    "branch": null,
+    "diff": "woman.act(\"sits down on the bench\", seconds=3)\nbench.occupant = \"woman in blue coat\"\nverify(\"Is the bench occupied by the woman?\", \"yes\")",
+    "repairs": []
+   },
+   {
+    "t": 28,
+    "cmd": "Nothing else happens.",
+    "cmd_resolved": "Nothing else happens.",
+    "branch": null,
+    "diff": "verify(\"Is the bench occupied by the woman?\", \"yes\")",
     "repairs": []
    }
   ],
-  "program": "easel = Thing(\"wooden easel\", at=\"center of room\")\ncanvas = Thing(\"blank white canvas\", at=\"on the easel\")\nstool = Thing(\"wooden stool\", at=\"near the easel\")\ntable = Thing(\"wooden table\", at=\"right side of room\")\npaint_pots = Thing(\"paint pots\", at=\"on the table\")\nworld.time_of_day = \"daylight\"\n\n# 3 s: The white canvas becomes covered with a colourful painting of flowers.\ncanvas.act(\"becomes covered with colorful flowers\", seconds=3)\ncanvas.painting = \"colorful flowers\"\nverify(\"Is the canvas covered with a painting?\", \"yes\")\n\n# 10 s: A tabby cat jumps onto the wooden stool and sits.\ncat = Creature(\"tabby cat\", at=\"on the stool\")\nverify(\"Is there a tabby cat on the stool?\", \"yes\")\n\n# 17 s: Evening falls and the room is lit by a warm lamp.\nworld.time_of_day = \"evening\"\nlamp = Thing(\"warm lamp\", at=\"room\")\nlamp.light = \"on\"\nverify(\"Is the room lit by a warm lamp?\", \"yes\")\n\n# 24 s: Nothing else changes.\nverify(\"Is the canvas covered with a painting?\", \"yes\")\nverify(\"Is there a tabby cat on the stool?\", \"yes\")\nverify(\"Is the room lit by a warm lamp?\", \"yes\")"
+  "program": "fountain = Thing(\"stone fountain\", at=\"center of town square\")\nbench = Thing(\"empty wooden bench\", at=\"near the fountain\")\nworld.time_of_day = \"afternoon\"\nworld.weather = \"sunny\"\n\n# 4 s: A woman in a blue coat walks in and stands by the fountain.\nwoman = Creature(\"woman in blue coat\", at=\"by the fountain\")\nverify(\"Is there a woman in a blue coat by the fountain?\", \"yes\")\n\n# 12 s: Nothing else changes.\nverify(\"Is there a woman in a blue coat by the fountain?\", \"yes\")\n\n# 20 s: The person who just arrived sits down on the bench.\nwoman.act(\"sits down on the bench\", seconds=3)\nbench.occupant = \"woman in blue coat\"\nverify(\"Is the bench occupied by the woman?\", \"yes\")\n\n# 28 s: Nothing else happens.\nverify(\"Is the bench occupied by the woman?\", \"yes\")"
+ },
+ {
+  "id": "bench_girl_teddy_bear",
+  "scene": "A park path with an empty wooden bench under a leafy tree, on a sunny day.",
+  "steps": [
+   {
+    "t": null,
+    "cmd": null,
+    "diff": "path = Thing(\"park path\", at=\"ground\")\nbench = Thing(\"wooden bench\", at=\"under the tree\")\ntree = Thing(\"leafy tree\", at=\"over the bench\")\nworld.time_of_day = \"day\"\nworld.weather = \"sunny\"",
+    "repairs": []
+   },
+   {
+    "t": 4,
+    "cmd": "A girl in a pink dress sits down on the bench.",
+    "cmd_resolved": "A girl in a pink dress sits down on the bench.",
+    "branch": null,
+    "diff": "girl = Creature(\"girl in a pink dress\", at=\"on the bench\")\nverify(\"Is a girl in a pink dress on the bench?\", \"yes\")",
+    "repairs": []
+   },
+   {
+    "t": 12,
+    "cmd": "Nothing else changes.",
+    "cmd_resolved": "Nothing else changes.",
+    "branch": null,
+    "diff": "verify(\"Is a girl in a pink dress on the bench?\", \"yes\")",
+    "repairs": []
+   },
+   {
+    "t": 20,
+    "cmd": "If a man is sitting on the bench, a black briefcase is put next to him; if a girl is sitting there, a big teddy bear is put next to her.",
+    "cmd_resolved": "A big teddy bear is put next to her.",
+    "branch": {
+     "question": "Is a man sitting on the bench?",
+     "answer": "no",
+     "then": "a black briefcase is put next to him",
+     "other": "a big teddy bear is put next to her"
+    },
+    "diff": "teddy_bear = Thing(\"big teddy bear\", at=\"next to the girl\")\nverify(\"Is a big teddy bear next to the girl?\", \"yes\")",
+    "repairs": []
+   },
+   {
+    "t": 28,
+    "cmd": "Nothing else happens.",
+    "cmd_resolved": "Nothing else happens.",
+    "branch": null,
+    "diff": "verify(\"Is a girl in a pink dress on the bench?\", \"yes\")\nverify(\"Is a big teddy bear next to the girl?\", \"yes\")",
+    "repairs": []
+   }
+  ],
+  "program": "path = Thing(\"park path\", at=\"ground\")\nbench = Thing(\"wooden bench\", at=\"under the tree\")\ntree = Thing(\"leafy tree\", at=\"over the bench\")\nworld.time_of_day = \"day\"\nworld.weather = \"sunny\"\n\n# 4 s: A girl in a pink dress sits down on the bench.\ngirl = Creature(\"girl in a pink dress\", at=\"on the bench\")\nverify(\"Is a girl in a pink dress on the bench?\", \"yes\")\n\n# 12 s: Nothing else changes.\nverify(\"Is a girl in a pink dress on the bench?\", \"yes\")\n\n# 20 s: If a man is sitting on the bench, a black briefcase is put next to him; if a girl is\nteddy_bear = Thing(\"big teddy bear\", at=\"next to the girl\")\nverify(\"Is a big teddy bear next to the girl?\", \"yes\")\n\n# 28 s: Nothing else happens.\nverify(\"Is a girl in a pink dress on the bench?\", \"yes\")\nverify(\"Is a big teddy bear next to the girl?\", \"yes\")"
  }
 ]

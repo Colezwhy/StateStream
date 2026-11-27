@@ -1,6 +1,6 @@
 """Generate interactive videos with StateStream on a frozen LongLive-1.3B.
 
-  CUDA_VISIBLE_DEVICES=0 python generate.py --out outputs/examples --ids t_attic_trunk --seeds 1
+  CUDA_VISIBLE_DEVICES=0 python generate.py --out outputs/examples --ids attic_trunk_owl --seeds 1
 
 Every video is written as <out>/<script id>_s<seed>.mp4 (16 fps, 832x480) next to a .json log (the agent's checks and
 commits, the prompt every 3 s, the scene rewrites). Videos that already exist are skipped, so several processes can share

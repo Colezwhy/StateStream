@@ -1,28 +1,6 @@
 [
  {
-  "id": "t_arctic_igloo",
-  "scene": "An igloo on the snow under a clear daytime sky, with a wide flat snowfield around it.",
-  "events": [
-   {
-    "t": 3,
-    "cmd": "A polar bear walks in and stops beside the igloo."
-   },
-   {
-    "t": 10,
-    "cmd": "Night falls and green northern lights appear in the sky."
-   },
-   {
-    "t": 17,
-    "cmd": "A red flag on a pole is planted in the snow next to the igloo."
-   },
-   {
-    "t": 24,
-    "cmd": "The polar bear walks away out of view."
-   }
-  ]
- },
- {
-  "id": "t_kitchen_kettle",
+  "id": "kitchen_cat",
   "scene": "A bright kitchen: a silver kettle sits on the stove, a wooden bowl of oranges on the counter, and a window with open white blinds above the sink.",
   "events": [
    {
@@ -44,29 +22,7 @@
   ]
  },
  {
-  "id": "t_art_studio",
-  "scene": "An art studio in daylight: a large blank white canvas on an easel, a wooden stool, and a table with paint pots.",
-  "events": [
-   {
-    "t": 3,
-    "cmd": "The white canvas becomes covered with a colourful painting of flowers."
-   },
-   {
-    "t": 10,
-    "cmd": "A tabby cat jumps onto the wooden stool and sits."
-   },
-   {
-    "t": 17,
-    "cmd": "Evening falls and the room is lit by a warm lamp."
-   },
-   {
-    "t": 24,
-    "cmd": "Nothing else changes."
-   }
-  ]
- },
- {
-  "id": "t_attic_trunk",
+  "id": "attic_trunk_owl",
   "scene": "A dim attic in daytime: a closed wooden trunk on the floorboards, a small round window, and old boxes in the corner.",
   "events": [
    {
@@ -88,68 +44,46 @@
   ]
  },
  {
-  "id": "t_library_book",
-  "scene": "A quiet library: tall wooden bookshelves and a reading table with an open red book and a glowing green desk lamp.",
+  "id": "town_square_arrival",
+  "scene": "A town square with a stone fountain and an empty wooden bench, on a sunny afternoon.",
   "events": [
    {
-    "t": 3,
-    "cmd": "The green desk lamp switches off."
+    "t": 4,
+    "cmd": "A woman in a blue coat walks in and stands by the fountain."
    },
    {
-    "t": 10,
-    "cmd": "The red book snaps shut."
+    "t": 12,
+    "cmd": "Nothing else changes."
    },
    {
-    "t": 17,
-    "cmd": "A black cat jumps onto the reading table and curls up next to the book."
+    "t": 20,
+    "cmd": "The person who just arrived sits down on the bench."
    },
    {
-    "t": 24,
-    "cmd": "The black cat stretches its front legs and yawns, then curls up again."
+    "t": 28,
+    "cmd": "Nothing else happens."
    }
   ]
  },
  {
-  "id": "t_aquarium_fish",
-  "scene": "A home aquarium lit with white light: clear water, green plants, a closed treasure chest on the gravel, and one orange goldfish.",
+  "id": "bench_girl_teddy_bear",
+  "scene": "A park path with an empty wooden bench under a leafy tree, on a sunny day.",
   "events": [
    {
-    "t": 3,
-    "cmd": "The lid of the treasure chest opens and bubbles stream out."
+    "t": 4,
+    "cmd": "A girl in a pink dress sits down on the bench."
    },
    {
-    "t": 10,
-    "cmd": "A bright blue fish swims in and stays near the plants."
+    "t": 12,
+    "cmd": "Nothing else changes."
    },
    {
-    "t": 17,
-    "cmd": "The aquarium light changes to a deep blue night light."
+    "t": 20,
+    "cmd": "If a man is sitting on the bench, a black briefcase is put next to him; if a girl is sitting there, a big teddy bear is put next to her."
    },
    {
-    "t": 24,
-    "cmd": "The orange goldfish swims a quick circle and returns to where it was."
-   }
-  ]
- },
- {
-  "id": "t_garden_shed",
-  "scene": "A garden in daylight: a wooden shed with its door closed, a wheelbarrow full of soil standing upright, and a bed of red tulips.",
-  "events": [
-   {
-    "t": 3,
-    "cmd": "The shed door swings open."
-   },
-   {
-    "t": 10,
-    "cmd": "The wheelbarrow tips over and soil spills onto the path."
-   },
-   {
-    "t": 17,
-    "cmd": "A robin lands on the handle of the wheelbarrow."
-   },
-   {
-    "t": 24,
-    "cmd": "The sun sets and the garden glows orange."
+    "t": 28,
+    "cmd": "Nothing else happens."
    }
   ]
  }

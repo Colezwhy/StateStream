@@ -80,25 +80,28 @@ export VLM_URL=http://localhost:8011/v1/chat/completions   # default; VLM_MODEL 
 ```
 
 ## 🚀 Inference
-### 📂 Examples
-`examples/` holds seven interaction scripts (a scene and four timed commands, 36 s) with the agent's programs and plans for them:
-```bash
-CUDA_VISIBLE_DEVICES=0 python generate.py --out outputs/examples --seeds 0                     # all seven
-CUDA_VISIBLE_DEVICES=0 python generate.py --out outputs/examples --ids t_attic_trunk --seeds 1  # one script
-```
-Each video is saved as `<id>_s<seed>.mp4` with a `.json` log next to it. One video takes about 3 minutes on one 48 GB GPU. Several processes can share an output folder; each takes the next video that is not done yet.
+Keep the agent server running: StateStream also asks it about the generated frames while it generates.
 
-### ✍️ Your own scripts
-Write them in the format of `examples/scripts.json`:
-```json
-[{"id": "my_scene", "scene": "A quiet harbour at dawn: ...", "events": [{"t": 3, "cmd": "A fishing boat sails in."}, ...]}]
+### 📂 Examples
+`examples/` holds four scripts from the [project page](https://colezwhy.github.io/statestream-page/) with the agent's programs and plans for them ([details](examples/README.md)). Generate them, each with the seed of its page video:
+```bash
+CUDA_VISIBLE_DEVICES=0 bash scripts/run_examples.sh outputs/examples
 ```
-Build the agent's programs and plans (the VLM server must be running), then generate:
+Each video is saved as `<id>_s<seed>.mp4` with a `.json` log, in about 3 minutes on one 48 GB GPU. Several processes can share an output folder.
+
+### ✍️ Build your own
+Write your scripts in the format of `examples/scripts.json`: the opening `scene`, then each prompt with the second `t` it arrives at (videos are 36 s; `--seconds` changes this).
+```json
+[{"id": "harbour_boat", "scene": "A quiet harbour at dawn: a wooden pier, a red fishing boat tied to it, and calm grey water.",
+  "events": [{"t": 3, "cmd": "A seagull lands on the end of the pier."}, {"t": 10, "cmd": "The red fishing boat sails out of the harbour."}, ...]}]
+```
+Name in `scene` every object a later prompt acts on, and leave about 7 s between prompts. Prompts may also refer to earlier ones ("the person who just arrived") or depend on the current state ("if a man … if a girl …"). Then let the agent build its world programs and plans (the agent server must be running), and generate:
 ```bash
 bash scripts/build_agent.sh my_scripts.json outputs/agent_mine
 python generate.py --out outputs/mine --scripts my_scripts.json --program outputs/agent_mine/programs_compiled.json \
-  --plan_effects outputs/agent_mine/plans_effects.json --plan_steps outputs/agent_mine/plans_steps.json
+  --plan_effects outputs/agent_mine/plans_effects.json --plan_steps outputs/agent_mine/plans_steps.json --seeds 0 1 2
 ```
+Each video's `.json` log lists every prompt with its checks on the generated frames and its final `status` (`done` or `unverified`).
 
 ## 📝 Citation
 Here is the bibtex reference. If you find our work interesting or useful, please give us a :star: or cite our paper!

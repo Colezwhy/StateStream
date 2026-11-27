@@ -1,5 +1,5 @@
 {
- "t_kitchen_kettle/0": {
+ "kitchen_cat/0": {
   "duration": 3.0,
   "sentence": "The silver kettle on the stove begins to boil, releasing white steam that pours from its spout upward and slightly toward the camera.",
   "moves": [
@@ -13,7 +13,7 @@
    "answer": "yes"
   }
  },
- "t_kitchen_kettle/1": {
+ "kitchen_cat/1": {
   "duration": 1.5,
   "sentence": "A grey tabby cat leaps up onto the counter and settles beside the wooden bowl of oranges.",
   "moves": [
@@ -27,7 +27,7 @@
    "answer": "yes"
   }
  },
- "t_kitchen_kettle/2": {
+ "kitchen_cat/2": {
   "duration": 2.5,
   "sentence": "The white blinds slide down from the top edge of the window and cover it completely.",
   "moves": [
@@ -41,7 +41,7 @@
    "answer": "yes"
   }
  },
- "t_kitchen_kettle/3": {
+ "kitchen_cat/3": {
   "duration": 2.5,
   "sentence": "The grey cat leaps down from the wooden counter toward the floor and exits the kitchen through the bottom edge of the frame.",
   "moves": [
@@ -55,115 +55,7 @@
    "answer": "no"
   }
  },
- "t_library_book/0": {
-  "duration": 1.5,
-  "sentence": "The green desk lamp’s glow fades out as its light switches off.",
-  "moves": [],
-  "after": {
-   "green_desk_lamp": "The green desk lamp sits on the reading table, now dark and unlit."
-  },
-  "done": {
-   "question": "Is the green desk lamp off?",
-   "answer": "yes"
-  }
- },
- "t_library_book/1": {
-  "duration": 1.2,
-  "sentence": "The open red book snaps shut with a quick motion, its cover closing toward the bottom edge of the frame.",
-  "moves": [
-   "open_red_book"
-  ],
-  "after": {
-   "open_red_book": "The red book lies closed on the reading table, its cover flat and still under the glowing green lamp."
-  },
-  "done": {
-   "question": "Is the red book closed?",
-   "answer": "yes"
-  }
- },
- "t_library_book/2": {
-  "duration": 2.5,
-  "sentence": "A black cat leaps onto the reading table and curls up next to the open red book.",
-  "moves": [
-   "black_cat"
-  ],
-  "after": {
-   "black_cat": "The black cat is curled up on the reading table, nestled beside the open red book, its tail twitching slightly."
-  },
-  "done": {
-   "question": "Is the black cat curled up on the reading table?",
-   "answer": "yes"
-  }
- },
- "t_library_book/3": {
-  "duration": 3.0,
-  "sentence": "The black cat stretches its front legs and yawns, then curls up again on the reading table near the glowing green lamp.",
-  "moves": [],
-  "after": {
-   "black_cat": "The black cat is curled up on the reading table, its tail tucked, eyes half-closed, occasionally twitching its ear."
-  },
-  "done": {
-   "question": "Is the black cat curled up on the reading table?",
-   "answer": "yes"
-  }
- },
- "t_aquarium_fish/0": {
-  "duration": 2.5,
-  "sentence": "The lid of the closed treasure chest on the gravel lifts upward and bubbles stream out toward the water surface.",
-  "moves": [
-   "treasure_chest_lid",
-   "bubbles"
-  ],
-  "after": {
-   "treasure_chest_lid": "The treasure chest lid is now open, resting upright on the gravel, revealing its interior.",
-   "bubbles": "Bubbles rise from the open chest and float upward, dispersing near the water surface."
-  },
-  "done": {
-   "question": "Is the treasure chest lid open?",
-   "answer": "yes"
-  }
- },
- "t_aquarium_fish/1": {
-  "duration": 3.0,
-  "sentence": "A bright blue fish swims into the frame from the top edge and glides near the green plants.",
-  "moves": [
-   "blue_fish"
-  ],
-  "after": {
-   "blue_fish": "A bright blue fish rests near the green plants, gently twitching its tail."
-  },
-  "done": {
-   "question": "Is the blue fish near the green plants?",
-   "answer": "yes"
-  }
- },
- "t_aquarium_fish/2": {
-  "duration": 2.5,
-  "sentence": "The aquarium light shifts from white to a deep blue night light, bathing the scene in cool tones.",
-  "moves": [],
-  "after": {
-   "aquarium_light": "The aquarium light is now a deep blue night light, casting a serene glow over the water, plants, treasure chest, and goldfish."
-  },
-  "done": {
-   "question": "Is the aquarium light now a deep blue night light?",
-   "answer": "yes"
-  }
- },
- "t_aquarium_fish/3": {
-  "duration": 1.5,
-  "sentence": "The orange goldfish swims in a quick circle near the gravel, then returns to its original spot.",
-  "moves": [
-   "goldfish"
-  ],
-  "after": {
-   "goldfish": "The orange goldfish rests near the closed treasure chest on the gravel, gently twitching its tail."
-  },
-  "done": {
-   "question": "Is the orange goldfish back in its original position?",
-   "answer": "yes"
-  }
- },
- "t_attic_trunk/0": {
+ "attic_trunk_owl/0": {
   "duration": 2.5,
   "sentence": "The lid of the closed wooden trunk creaks upward and settles open, revealing its dark interior.",
   "moves": [
@@ -177,7 +69,7 @@
    "answer": "yes"
   }
  },
- "t_attic_trunk/1": {
+ "attic_trunk_owl/1": {
   "duration": 3.0,
   "sentence": "Moonlight streams through the small round window, casting a pale glow across the attic floorboards and onto the closed wooden trunk.",
   "moves": [],
@@ -187,7 +79,7 @@
    "answer": "yes"
   }
  },
- "t_attic_trunk/2": {
+ "attic_trunk_owl/2": {
   "duration": 3.0,
   "sentence": "A barn owl glides through the attic air, wings beating softly, and lands gracefully on the top edge of the wooden trunk.",
   "moves": [
@@ -201,7 +93,7 @@
    "answer": "yes"
   }
  },
- "t_attic_trunk/3": {
+ "attic_trunk_owl/3": {
   "duration": 2.5,
   "sentence": "The owl turns its head around to the left, then smoothly returns its gaze forward.",
   "moves": [
@@ -215,153 +107,99 @@
    "answer": "yes"
   }
  },
- "t_arctic_igloo/0": {
+ "town_square_arrival/0": {
   "duration": 3.0,
-  "sentence": "A polar bear walks into the frame from the left and stops beside the igloo.",
+  "sentence": "A woman in a blue coat walks into the frame from the left and stops by the stone fountain.",
   "moves": [
-   "polar_bear"
+   "woman"
   ],
   "after": {
-   "polar_bear": "The polar bear stands beside the igloo, looking around with its head slightly turned."
+   "woman": "The woman in the blue coat stands by the stone fountain, looking down at the water with her hands clasped in front of her."
   },
   "done": {
-   "question": "Is the polar bear beside the igloo?",
+   "question": "Is the woman in the blue coat standing by the fountain?",
    "answer": "yes"
   }
  },
- "t_arctic_igloo/1": {
-  "duration": 4.5,
-  "sentence": "The sky darkens as green northern lights begin to shimmer and dance across the clear dome above the igloo.",
-  "moves": [],
-  "after": {},
-  "done": {
-   "question": "Is the sky now showing northern lights?",
-   "answer": "yes"
-  }
- },
- "t_arctic_igloo/2": {
-  "duration": 2.5,
-  "sentence": "A red flag on a pole is driven into the snow next to the igloo, standing upright.",
-  "moves": [
-   "flag_pole"
-  ],
-  "after": {
-   "flag_pole": "A red flag on a pole stands planted in the snow next to the igloo, fluttering slightly in the breeze."
-  },
-  "done": {
-   "question": "Is the red flag on a pole planted in the snow next to the igloo?",
-   "answer": "yes"
-  }
- },
- "t_arctic_igloo/3": {
-  "duration": 3.0,
-  "sentence": "The polar bear walks steadily toward the top edge of the frame and exits view.",
-  "moves": [
-   "polar_bear"
-  ],
-  "after": {},
-  "done": {
-   "question": "Is the polar bear no longer in view?",
-   "answer": "yes"
-  }
- },
- "t_garden_shed/0": {
-  "duration": 2.5,
-  "sentence": "The wooden shed door swings open toward the camera, revealing the interior.",
-  "moves": [
-   "shed_door"
-  ],
-  "after": {
-   "shed_door": "The wooden shed door stands open, revealing the interior, and remains slightly ajar."
-  },
-  "done": {
-   "question": "Is the shed door open?",
-   "answer": "yes"
-  }
- },
- "t_garden_shed/1": {
-  "duration": 2.5,
-  "sentence": "The wheelbarrow tips over to the right, spilling soil onto the path.",
-  "moves": [
-   "wheelbarrow"
-  ],
-  "after": {
-   "wheelbarrow": "The wheelbarrow lies on its side to the right, its wheels off the ground, with soil spilled across the path."
-  },
-  "done": {
-   "question": "Is the wheelbarrow lying on its side with soil spilled on the path?",
-   "answer": "yes"
-  }
- },
- "t_garden_shed/2": {
-  "duration": 2.5,
-  "sentence": "A red robin lands gracefully on the handle of the upright wheelbarrow filled with soil.",
-  "moves": [
-   "robin"
-  ],
-  "after": {
-   "robin": "The robin perches on the wheelbarrow handle, head tilted slightly, pecking at a speck of dirt."
-  },
-  "done": {
-   "question": "Is the robin still on the wheelbarrow handle?",
-   "answer": "yes"
-  }
- },
- "t_garden_shed/3": {
-  "duration": 4.5,
-  "sentence": "The sky turns orange as the sun sets behind the shed, casting a warm glow over the tulips and the wheelbarrow.",
-  "moves": [],
-  "after": {},
-  "done": {
-   "question": "Is the sky glowing orange?",
-   "answer": "yes"
-  }
- },
- "t_art_studio/0": {
-  "duration": 3.5,
-  "sentence": "The blank white canvas gradually fills with vibrant, blooming flowers in vivid colors.",
-  "moves": [],
-  "after": {
-   "canvas": "The canvas now displays a colorful painting of flowers, still on the easel."
-  },
-  "done": {
-   "question": "Is the canvas covered with a colorful painting of flowers?",
-   "answer": "yes"
-  }
- },
- "t_art_studio/1": {
-  "duration": 1.5,
-  "sentence": "A tabby cat leaps from the floor and lands gracefully on the wooden stool, settling with a slight shift of its paws.",
-  "moves": [
-   "cat"
-  ],
-  "after": {
-   "cat": "The tabby cat sits upright on the wooden stool, tail curled around its paws, eyes half-lidded as it watches the canvas."
-  },
-  "done": {
-   "question": "Is the tabby cat sitting on the wooden stool?",
-   "answer": "yes"
-  }
- },
- "t_art_studio/2": {
-  "duration": 3.0,
-  "sentence": "A warm lamp appears in the corner of the studio, casting a soft golden glow across the canvas and table.",
-  "moves": [],
-  "after": {
-   "lamp": "The warm lamp sits in the corner of the studio, glowing softly and illuminating the canvas and table."
-  },
-  "done": {
-   "question": "Is the lamp now lit and in the corner of the studio?",
-   "answer": "yes"
-  }
- },
- "t_art_studio/3": {
+ "town_square_arrival/1": {
   "duration": 0.75,
-  "sentence": "The art studio remains unchanged with the blank white canvas on the easel, the wooden stool, and the table with paint pots.",
+  "sentence": "The town square remains unchanged, with the stone fountain and the empty wooden bench still in place under the sunny afternoon light.",
   "moves": [],
   "after": {},
   "done": {
-   "question": "Is the scene still the art studio with the blank canvas, stool, and table with paint pots?",
+   "question": "Is the scene still the same as before the command?",
+   "answer": "yes"
+  }
+ },
+ "town_square_arrival/2": {
+  "duration": 2.5,
+  "sentence": "A woman in a blue coat walks toward the bench and sits down on it.",
+  "moves": [
+   "woman"
+  ],
+  "after": {
+   "bench": "The bench now holds a woman in a blue coat, who is sitting with her hands resting on her lap."
+  },
+  "done": {
+   "question": "Is the woman sitting on the bench?",
+   "answer": "yes"
+  }
+ },
+ "town_square_arrival/3": {
+  "duration": 0.75,
+  "sentence": "The stone fountain and the empty wooden bench remain unchanged in the town square under the sunny afternoon light.",
+  "moves": [],
+  "after": {},
+  "done": {
+   "question": "Is the stone fountain still in the center of the town square?",
+   "answer": "yes"
+  }
+ },
+ "bench_girl_teddy_bear/0": {
+  "duration": 2.5,
+  "sentence": "A girl in a pink dress walks toward the bench and sits down on it.",
+  "moves": [
+   "girl"
+  ],
+  "after": {
+   "girl": "The girl in a pink dress sits on the bench, her hands resting on her knees as she looks around the park."
+  },
+  "done": {
+   "question": "Is the girl sitting on the bench?",
+   "answer": "yes"
+  }
+ },
+ "bench_girl_teddy_bear/1": {
+  "duration": 0.75,
+  "sentence": "The park path and wooden bench remain unchanged under the leafy tree.",
+  "moves": [],
+  "after": {},
+  "done": {
+   "question": "Is the park path still visible under the leafy tree?",
+   "answer": "yes"
+  }
+ },
+ "bench_girl_teddy_bear/2": {
+  "duration": 2.5,
+  "sentence": "A big teddy bear is placed next to the wooden bench under the leafy tree.",
+  "moves": [
+   "teddy_bear"
+  ],
+  "after": {
+   "teddy_bear": "A big teddy bear sits next to the wooden bench under the leafy tree, slightly tilted as if recently placed."
+  },
+  "done": {
+   "question": "Is the big teddy bear next to the wooden bench under the leafy tree?",
+   "answer": "yes"
+  }
+ },
+ "bench_girl_teddy_bear/3": {
+  "duration": 0.75,
+  "sentence": "The wooden bench remains empty under the leafy tree on the park path.",
+  "moves": [],
+  "after": {},
+  "done": {
+   "question": "Is the bench still empty?",
    "answer": "yes"
   }
  }
