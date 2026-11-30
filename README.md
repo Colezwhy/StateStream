@@ -49,8 +49,11 @@ World-State Planning uses the State Planner to turn state code and a new interac
 
 ## 🛠️ Installation
 ### 🐍 Environment
-Python 3.12, CUDA 12.8:
+Python 3.12, CUDA 12.8. All commands below run from the repository root:
 ```bash
+git clone https://github.com/Colezwhy/StateStream.git
+cd StateStream
+ROOT=$(pwd)   # absolute path of the repository, used below
 conda create -n statestream python=3.12 -y
 conda activate statestream
 pip install -r requirements.txt
@@ -61,15 +64,16 @@ The LongLive interactive pipeline is used unchanged, as packaged in TempAct's `s
 ```bash
 git clone https://github.com/jingw193/TempAct third_party/TempAct
 git -C third_party/TempAct checkout 8309684
-export TEMPACT_ROOT=$PWD/third_party/TempAct
+export TEMPACT_ROOT=$ROOT/third_party/TempAct
 ```
 
 ### 📦 Checkpoints
 ```bash
 huggingface-cli download Wan-AI/Wan2.1-T2V-1.3B --local-dir ckpts/Wan2.1-T2V-1.3B
 huggingface-cli download Efficient-Large-Model/LongLive-1.3B --local-dir ckpts/LongLive-1.3B   # models/longlive_base.pt, models/lora.pt
-export WAN_CKPT=$PWD/ckpts/Wan2.1-T2V-1.3B LONGLIVE_CKPT=$PWD/ckpts/LongLive-1.3B
+export WAN_CKPT=$ROOT/ckpts/Wan2.1-T2V-1.3B LONGLIVE_CKPT=$ROOT/ckpts/LongLive-1.3B
 ```
+`TEMPACT_ROOT`, `WAN_CKPT` and `LONGLIVE_CKPT` must be absolute paths, hence `$ROOT`. Like `ROOT`, they last only for the current terminal: set them again in a new one before generating.
 
 ### 🤖 Agent
 Serve Qwen3-VL-8B-Instruct with vLLM, in a separate environment (`pip install vllm==0.26.0`) and on its own GPU:
@@ -87,7 +91,6 @@ Keep the agent server running: StateStream also asks it about the generated fram
 ```bash
 CUDA_VISIBLE_DEVICES=0 bash scripts/run_examples.sh outputs/examples
 ```
-Each video is saved as `<id>_s<seed>.mp4` with a `.json` log, in about 3 minutes on one 48 GB GPU. Several processes can share an output folder.
 
 ### ✍️ Build your own
 Write your scripts in the format of `examples/scripts.json`: the opening `scene`, then each prompt with the second `t` it arrives at (videos are 36 s; `--seconds` changes this).
