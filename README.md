@@ -15,7 +15,9 @@
 >**TL;DR**: <em> We present StateStream, an agentic framework that reasons over a persistent world state to control interactive long video generation: it plans each interactive prompt against that state, steers the generator's text and visual memory accordingly, and checks generated frames before accepting changes, all on a frozen video generator without task-specific training.</em>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b?logo=arxiv&logoColor=white" alt="arXiv">
+  <a href="https://arxiv.org/abs/2611.40451">
+    <img src="https://img.shields.io/badge/arXiv-2611.40451-b31b1b?logo=arxiv&logoColor=white" alt="arXiv">
+  </a>
   <a href="https://colezwhy.github.io/statestream-page/">
     <img src="https://img.shields.io/badge/Project-Website-green">
   </a>
@@ -36,7 +38,7 @@ Generating interactive long videos requires tracking an evolving world and reaso
 ## 📢 Updates and TODOs
 - ✅ 11/22/2026: Initialize the project page.
 - ✅ 11/26/2026: Release the inference code on LongLive-1.3B, with Qwen3-VL-8B as the agent.
-- ⏳ Release the paper on arXiv.
+- ✅ 11/30/2026: Release the paper on [arXiv](https://arxiv.org/abs/2611.40451).
 
 ## 🧭 Method
 <p align="center">
@@ -122,7 +124,7 @@ Here is the bibtex reference. If you find our work interesting or useful, please
 @article{zhou2026statestream,
   title={StateStream: Agentic World-State Reasoning and Control for Interactive Long Video Generation},
   author={Zhou, Junwei and Zhang, Yuyao and Tai, Yu-Wing},
-  journal={arXiv preprint},
+  journal={arXiv preprint arXiv:2611.40451},
   year={2026}
 }
 ```
